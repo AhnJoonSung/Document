@@ -85,7 +85,7 @@ function renderContent(d) {
       body: `<div class="facts">
           <div><b>${d.lectures.length}</b><span>기업·기관 강의</span></div>
           <div><b>${avg.toFixed(2)}</b><span>평균 만족도</span></div>
-          <div><b>143명</b><span>최대 과정 인원</span></div>
+          <div><b>430+</b><span>누적 수강생</span></div>
         </div>
         <ul class="lec-list">${d.lectures.map((l) => { const pi = lecPh.findIndex((p) => p.lecture === l.title); return `<li${pi >= 0 ? ` class="has-ph" data-ph="${pi}" tabindex="0"` : ''} title="${esc(l.title)}"><span class="t">${esc(l.org)}${pi >= 0 ? '<i class="cam" aria-label="현장 사진 있음"></i>' : ''}</span><span class="k">${l.satisfaction ? esc(l.satisfaction) : ''}</span></li>`; }).join('')}</ul>`,
     },
@@ -134,7 +134,7 @@ function renderContent(d) {
   const activities = `<section class="role role-split acts-block" id="activities" style="--c:#E8ECF5">
       <div class="role-inner reveal">
         <div class="role-top"><h2 class="role-word">Activities</h2>
-        <p class="role-head">배우고, 심사하고, 면접 봅니다</p></div>
+        <p class="role-head">배우고, 멘토링하고, 심사합니다</p></div>
         <ul class="acts">${acts.map((a) => { const pi = actPh.findIndex((p) => p.lecture === a.event); return `<li${pi >= 0 ? ` class="has-ph" data-ph="${pi}" tabindex="0"` : ''}><b>${esc(a.role)}</b><span class="t">${esc(a.event)}${pi >= 0 ? '<i class="cam" aria-label="현장 사진 있음"></i>' : ''}</span><em>${ym(a.date)}</em></li>`; }).join('')}</ul>
       </div>${viewer(actPh, '활동 현장 사진')}</section>`;
   roleHtml.push(products, activities);

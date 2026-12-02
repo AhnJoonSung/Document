@@ -14,8 +14,8 @@
   },
   "numbers": [
     {
-      "value": "11",
-      "label": "기업·기관 AI 강의·교육"
+      "value": "430+",
+      "label": "직접 가르친 기업·기관 수강생"
     },
     {
       "value": "1,600+",
@@ -26,7 +26,7 @@
       "label": "AX 인재전쟁 온라인 회원"
     },
     {
-      "value": "970+",
+      "value": "740+",
       "label": "APTA 누적 응시"
     }
   ],
@@ -94,8 +94,8 @@
         "video": "assets/product/axwar.mp4",
         "poster": "assets/product/axwar.jpg",
         "host": "axacademy.ai",
-        "stat": "2,900+",
-        "statLabel": "1회차 참가 신청"
+        "stat": "4,700+",
+        "statLabel": "누적 가입 회원"
       },
       "short": "AX 인재전쟁 온라인",
       "oneLine": "기업 실무 문제를 AI로 풀고 채용까지 잇는 경진대회"
@@ -107,7 +107,7 @@
       "role": "기획·개발",
       "summary": "임직원이 격리된 실행환경에서 AI를 직접 쓰며 과제를 풀면 AI가 채점해 개인 리포트를 발행하는 B2B 역량진단 플랫폼",
       "highlights": [
-        "누적 응시 970여 건, 금융·제약 등 B2B 고객사 4곳(단일 회차 최대 592명)",
+        "누적 응시 740여 건, 금융·제약 등 B2B 고객사 4곳(단일 회차 최대 592명)",
         "AI 에이전트(MCP) 기반 문항 출제·회차 운영 도구, 동시 응시 부하테스트, 체험판·개인 리포트"
       ],
       "url": "https://axacademy.ai/assessment",
@@ -115,8 +115,8 @@
         "video": "assets/product/assessment.mp4",
         "poster": "assets/product/assessment.jpg",
         "host": "axacademy.ai/assessment",
-        "stat": "592명",
-        "statLabel": "단일 회차 최대 응시"
+        "stat": "740+",
+        "statLabel": "누적 응시"
       },
       "short": "APTA",
       "oneLine": "AI를 직접 쓰며 푼 과제를 AI가 채점하는 역량진단"
@@ -135,8 +135,8 @@
         "image": "assets/product/axedu.jpg",
         "host": "edu.jocodingax.ai",
         "note": "강사 화면 · 강의명은 흐리게 처리",
-        "stat": "50+",
-        "statLabel": "운영 중인 교육 기수"
+        "stat": "1,600+",
+        "statLabel": "누적 수강생"
       },
       "short": "Ax Edu",
       "oneLine": "고객사·강사·계약·만족도를 한곳에서 굴리는 교육 운영"
@@ -301,6 +301,13 @@
   ],
   "activities": [
     {
+      "event": "2026 오픈소스 페스티벌 AI 커리어 부트캠프",
+      "org": "과학기술정보통신부 주최 · 정보통신산업진흥원(NIPA) 주관",
+      "role": "멘토",
+      "date": "2026-12",
+      "detail": "「AI 커리어 부트캠프」 멘토로 참가자의 AI 실무 역량·커리어 방향 멘토링"
+    },
+    {
       "event": "2026 오픈소스 페스티벌",
       "org": "과학기술정보통신부 주최 · 정보통신산업진흥원(NIPA) 주관",
       "role": "모의 면접관",
@@ -368,6 +375,12 @@
     {
       "date": "2026.12",
       "label": "모의 면접관",
+      "where": "2026 오픈소스 페스티벌",
+      "role": "Instructor"
+    },
+    {
+      "date": "2026.12",
+      "label": "AI 커리어 부트캠프 멘토",
       "where": "2026 오픈소스 페스티벌",
       "role": "Instructor"
     }
