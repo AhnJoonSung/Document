@@ -1,14 +1,67 @@
 <!doctype html>
 <html lang="ko">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/Document/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>안준성 | PM & Backend Developer</title>
-    <script type="module" crossorigin src="/Document/assets/index-C99Z2GPp.js"></script>
-    <link rel="stylesheet" crossorigin href="/Document/assets/index-DSNOieRM.css">
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>안준성 · Developer, Instructor, Founder, Builder</title>
+<meta name="description" content="백엔드 개발자로 시작해 PM, AI 강사, 공동창업자까지. 필요한 역할이 생기면 직접 해 보는 빌더 안준성.">
+<link rel="preload" as="image" href="assets/hero/prism.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="stage" aria-hidden="true"><img id="art" src="assets/hero/prism.jpg" alt="" fetchpriority="high"><canvas id="fx"></canvas><div class="sweep"></div></div>
+
+<header class="nav">
+  <a class="nav-name" href="#top">안준성</a>
+  <nav class="nav-links">
+    <a href="#roles">역할</a>
+    <a href="#path">걸어온 길</a>
+    <a href="#contact">연락</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="hero-name"><span>안준성</span> Ahn Joonsung</p>
+    <h1 class="hero-title">
+      <a href="#role-developer" data-role="0">Developer.</a>
+      <a href="#role-instructor" data-role="1">Instructor.</a><br>
+      <a href="#role-founder" data-role="2">Founder.</a>
+      <a href="#role-builder" data-role="3">Builder.</a>
+    </h1>
+    <p class="hero-sub">개발자로 시작해 강사, 창업자까지. 필요하면 직접 만듭니다.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#roles">해 온 일 보기</a>
+      <a class="btn btn-ghost" id="cta-github" href="https://github.com/AhnJoonSung" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </section>
+
+  <section class="numbers" aria-label="숫자로 보는 일">
+    <div class="numbers-rule"></div>
+    <div class="numbers-grid" id="numbers"></div>
+  </section>
+
+  <div id="roles"></div>
+</main>
+
+<section class="path" id="path">
+  <h2 class="path-title">한 줄기에서 갈라진 길</h2>
+  
+  <ol class="path-line" id="milestones"></ol>
+</section>
+
+<footer class="contact" id="contact">
+  <h2 class="contact-title">함께 만들 일이 있다면</h2>
+  <a class="contact-mail" id="mail" href="#"></a>
+  <div class="contact-links" id="links"></div>
+  <div class="contact-meta" id="meta"></div>
+  <p class="contact-foot">마지막 갱신 <span id="updated"></span></p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
 </html>

@@ -1,0 +1,568 @@
+{
+  "updated": "2026-12-01",
+  "name": "안준성",
+  "name_en": "Ahn Joonsung",
+  "identity": {
+    "line": "개발자, 강사, 창업자. 필요하면 직접 해 보는 빌더",
+    "roles": [
+      "Developer",
+      "Instructor",
+      "Founder",
+      "Builder"
+    ],
+    "current": "조코딩AX파트너스 공동창업자 · 교육사업 총괄"
+  },
+  "numbers": [
+    {
+      "value": "11",
+      "label": "기업·기관 AI 강의·교육"
+    },
+    {
+      "value": "1,600+",
+      "label": "Ax Edu로 운영 중인 수강생"
+    },
+    {
+      "value": "4,700+",
+      "label": "AX 인재전쟁 온라인 회원"
+    },
+    {
+      "value": "970+",
+      "label": "APTA 누적 응시"
+    }
+  ],
+  "career": [
+    {
+      "company": "주식회사 조코딩AX파트너스",
+      "role": "공동창업자 · 교육사업 총괄",
+      "start": "2026-05",
+      "end": null,
+      "chapter": "Founder",
+      "flow": [
+        "고객 요구사항 정리",
+        "커리큘럼·강사진 구성",
+        "일정·계약 조율",
+        "실습 환경 준비와 현장 운영",
+        "교육 후 성과 관리"
+      ],
+      "facts": [
+        {
+          "value": "30여 곳",
+          "label": "Ax Edu로 운영 중인 고객사"
+        },
+        {
+          "value": "50여 개",
+          "label": "교육 기수"
+        },
+        {
+          "value": "1,600여 명",
+          "label": "수강생"
+        }
+      ],
+      "description": "기업·기관 대상 AI 교육 사업의 기획과 운영을 총괄. 고객 요구사항 정리, 커리큘럼·강사진 구성, 일정·계약 조율, 실습 환경 준비와 현장 운영, 교육 후 성과 관리까지 전 과정을 맡고, 교육 운영 플랫폼(Ax Edu) 기능 기획·개발로 반복 업무를 자동화한다."
+    },
+    {
+      "company": "주식회사 대모산개발단",
+      "role": "PM 및 풀스택 개발자",
+      "start": "2025-10",
+      "end": "2026-04",
+      "chapter": "PM",
+      "description": "총괄 PM이자 풀스택 개발자로 여행·쇼핑몰·헬스케어 3개 프로덕트의 요구사항 분석·일정 관리부터 DB 설계, 개발, 배포·테스트까지 주도."
+    },
+    {
+      "company": "주식회사 드림시스",
+      "role": "백엔드 개발자",
+      "start": "2025-03",
+      "end": "2025-10",
+      "chapter": "Developer",
+      "description": "반도체 장비 자동화 EAP 솔루션과 대용량 파일 전송·메타데이터 관리 시스템 백엔드 개발. Spring Boot·MyBatis·MariaDB API 설계, SFTP 비동기 전송, 체크섬 무결성 검증, 재시도·Webhook·로그 관리, Xen Server 다중 OS 배포."
+    }
+  ],
+  "projects": [
+    {
+      "title": "AX 인재전쟁 온라인",
+      "url": "https://axacademy.ai",
+      "start": "2026-10",
+      "end": null,
+      "role": "플랫폼 PO·개발 리드",
+      "summary": "기업 실무 문제를 AI로 풀어 제출하고 채용으로 연결하는 온라인 AI 경진대회 플랫폼",
+      "highlights": [
+        "회원 4,700여 명, 두 달간 순방문자 14,000여 명·페이지뷰 68,000여 회",
+        "삼일PwC 출제 1회차 참가 신청 2,900여 명·제출 614건",
+        "참가·제출 흐름, 참가자 AI 사용 기록 수집·퍼널 대시보드, 강의 판매 페이지 개발"
+      ],
+      "media": {
+        "video": "assets/product/axwar.mp4",
+        "poster": "assets/product/axwar.jpg",
+        "host": "axacademy.ai",
+        "stat": "2,900+",
+        "statLabel": "1회차 참가 신청"
+      },
+      "short": "AX 인재전쟁 온라인",
+      "oneLine": "기업 실무 문제를 AI로 풀고 채용까지 잇는 경진대회"
+    },
+    {
+      "title": "APTA - AI 실무역량평가 플랫폼",
+      "start": "2026-09",
+      "end": null,
+      "role": "기획·개발",
+      "summary": "임직원이 격리된 실행환경에서 AI를 직접 쓰며 과제를 풀면 AI가 채점해 개인 리포트를 발행하는 B2B 역량진단 플랫폼",
+      "highlights": [
+        "누적 응시 970여 건, 금융·제약 등 B2B 고객사 4곳(단일 회차 최대 592명)",
+        "AI 에이전트(MCP) 기반 문항 출제·회차 운영 도구, 동시 응시 부하테스트, 체험판·개인 리포트"
+      ],
+      "url": "https://axacademy.ai/assessment",
+      "media": {
+        "video": "assets/product/assessment.mp4",
+        "poster": "assets/product/assessment.jpg",
+        "host": "axacademy.ai/assessment",
+        "stat": "592명",
+        "statLabel": "단일 회차 최대 응시"
+      },
+      "short": "APTA",
+      "oneLine": "AI를 직접 쓰며 푼 과제를 AI가 채점하는 역량진단"
+    },
+    {
+      "title": "Ax Edu - 기업교육 운영 플랫폼",
+      "start": "2026-06",
+      "end": null,
+      "role": "기능 개발",
+      "summary": "고객사·기수·강사 배정·계약·과제·만족도·1:1 퍼실리테이팅을 한곳에서 관리하는 교육 운영 플랫폼",
+      "highlights": [
+        "고객사 30여 곳, 교육 기수 50여 개, 수강생 1,600여 명 운영",
+        "1:1 퍼실리테이팅 시간표 자동 배치, 강사 전자계약 발송, AI 연동(MCP) 서버"
+      ],
+      "media": {
+        "image": "assets/product/axedu.jpg",
+        "host": "edu.jocodingax.ai",
+        "note": "강사 화면 · 강의명은 흐리게 처리",
+        "stat": "50+",
+        "statLabel": "운영 중인 교육 기수"
+      },
+      "short": "Ax Edu",
+      "oneLine": "고객사·강사·계약·만족도를 한곳에서 굴리는 교육 운영"
+    },
+    {
+      "title": "AI 여행 일정 플래너 앱 (외주)",
+      "start": "2025-11",
+      "end": "2026-11",
+      "role": "PM·풀스택 리드",
+      "summary": "여러 나라를 도는 여행 일정을 AI가 짜 주는 앱(iOS·Android·웹, 10개 언어)",
+      "highlights": [
+        "요구사항·버그 대응부터 출시 심사 제출, 개발환경 이관까지 전 과정 관리",
+        "AI 도시 간 이동 경로 추천, 동선 최적화 일정 생성, 구글맵 링크 장소 등록 자동화",
+        "백엔드 구축·코드 리뷰·병합, AWS 배포"
+      ],
+      "short": "AI 여행 일정 앱"
+    },
+    {
+      "title": "이커머스 셀러 운영 자동화 서비스",
+      "start": "2026-04",
+      "end": "2026-07",
+      "role": "PM·주 개발자",
+      "summary": "상품 키워드 추천·쿠팡 상품 등록·1688 이미지 번역·AI 상세정보 생성을 한곳에서 처리 (패션 이커머스 기업)",
+      "highlights": [
+        "상품 이미지를 AI가 읽고 검색어 데이터와 맞춰 키워드 자동 선정, 다중 상품 동시 처리",
+        "Gemini·Claude·GPT 모델 선택 구조, 백엔드·프론트·배포 전담(커밋 94%)",
+        "개발 후 같은 고객사 임직원 AI 교육으로 연결"
+      ],
+      "short": "이커머스 셀러 자동화"
+    },
+    {
+      "title": "식단 관리 웹앱(PWA) (외주)",
+      "start": "2025-10",
+      "end": "2026-04",
+      "role": "PM·풀스택 개발",
+      "summary": "식사·영양소·체중 기록으로 목표 칼로리를 매일 자동 조정하는 식단 관리 서비스",
+      "highlights": [
+        "목표 칼로리 자동 조정 로직, 체중·영양 통계 API·차트, 성과 보고서",
+        "백엔드 CI/CD(GitHub Actions → ECR → EC2) 구축"
+      ],
+      "short": "식단 관리 앱"
+    },
+    {
+      "title": "SK hynix - EAP 솔루션 유지보수·마이그레이션",
+      "start": "2025-07",
+      "end": "2025-10",
+      "role": "백엔드",
+      "summary": "반도체 장비 자동화 EAP(Equipment Automation Program) 솔루션 유지보수와 시스템 마이그레이션",
+      "highlights": []
+    },
+    {
+      "title": "삼성전자 온양사업장 - 장비 데이터 수집·전송 프로그램",
+      "start": "2025-05",
+      "end": "2025-10",
+      "role": "백엔드",
+      "summary": "제조사별 장비 데이터를 표준 형식으로 바꾸는 파서, 이벤트 기반 수집 파이프라인, 설치·배포 자동화",
+      "highlights": []
+    },
+    {
+      "title": "KAIST 나노종합기술원 - File Browsing System",
+      "start": "2025-03",
+      "end": "2025-10",
+      "role": "백엔드",
+      "summary": "반도체 공정 장비 대용량 파일 전송·메타데이터 관리, 비동기 전송·무결성 검증·재시도 로직",
+      "highlights": []
+    }
+  ],
+  "lectures": [
+    {
+      "org": "채널A",
+      "title": "취재기자 업무 자동화 교육",
+      "start": "2026-09",
+      "end": "2026-12",
+      "role": "주강사",
+      "satisfaction": 4.77,
+      "detail": "취재기자 대상 2시간 실습형. Claude Cowork로 키워드 기사 브리핑 자동화, 원문 대조가 되는 분석 표 제작"
+    },
+    {
+      "org": "농협정보시스템",
+      "title": "AX Leader 과정",
+      "start": "2026-11",
+      "end": "2026-11",
+      "role": "주강사",
+      "satisfaction": 4.79,
+      "detail": "문제 선별 → AI 적용 판단 → 구조 설계 → 프로토타입. Claude Code로 업무 에이전트 제작, 사내 AX Hub 배포까지"
+    },
+    {
+      "org": "한국산업단지공단",
+      "title": "AI 에이전트 실무교육",
+      "start": "2026-11",
+      "end": "2026-11",
+      "role": "주강사",
+      "satisfaction": 5,
+      "detail": "직원 12명, 2회차 12시간. 정합성 검사 실습, 각자 업무 문제를 바이브코딩 도구로 자동화"
+    },
+    {
+      "org": "한국언론진흥재단",
+      "title": "대구지사 언론인 전문연수 - AI 바이브코딩 실습",
+      "start": "2026-11",
+      "end": "2026-11",
+      "role": "주강사",
+      "satisfaction": 4.66,
+      "detail": "지역 언론인 1박 2일. 주장 한 문장 → 웹 근거 수집 → 단계별 사실 판정 팩트체크 도구 제작"
+    },
+    {
+      "org": "NIA 한국지능정보사회진흥원",
+      "title": "AI 활용교육 2차",
+      "start": "2026-10",
+      "end": "2026-10",
+      "role": "주강사",
+      "satisfaction": 5,
+      "detail": "Claude Code에 MCP·스킬·브라우저 제어를 연결한 행정 업무 자동화, 국회 발언 알리미 제작"
+    },
+    {
+      "org": "아머스포츠 코리아",
+      "title": "AI 응용 강의 - 실습 파트",
+      "start": "2026-08",
+      "end": "2026-09",
+      "role": "운영 총괄·주강사",
+      "detail": "임직원 143명, 3개 트랙 11회차 설계·운영, Claude Desktop·Skills 실습"
+    },
+    {
+      "org": "선엔지니어링",
+      "title": "AX 1기 임직원 AI 활용·바이브코딩 과정",
+      "start": "2026-05",
+      "end": "2026-09",
+      "role": "운영 총괄",
+      "detail": "임직원 21명, 4개월. 단체 강의 6회차 + 1:1 퍼실리테이팅, 데모데이·수료식까지"
+    },
+    {
+      "org": "주식회사 PBR(리얼코코)",
+      "title": "대표·임직원 AI·바이브코딩 맞춤 심화 교육",
+      "start": "2026-08",
+      "end": "2026-08",
+      "role": "운영 총괄·주강사",
+      "detail": "10시간 맞춤 과정. 사전 업무 진단부터 교안·강의까지, Hermes 기반 개인 업무 비서 구축"
+    },
+    {
+      "org": "슈피겐코리아",
+      "title": "임원 대상 AI 바이브코딩 업무혁신 과정",
+      "start": "2026-04",
+      "end": "2026-08",
+      "role": "운영 총괄·실습 강사",
+      "detail": "임원 10명, 8회차. 임원별 관리 업무 자동화, 1:1 퍼실리테이팅·전사 특강으로 연계"
+    },
+    {
+      "org": "농협정보시스템",
+      "title": "임직원 AI 활용·바이브코딩 교육",
+      "start": "2026-06",
+      "end": "2026-07",
+      "role": "운영 총괄",
+      "detail": "임직원 35명, 4회차. 결과물을 사내 AI 해커톤으로 연결, 심사 시스템 구축·운영"
+    },
+    {
+      "org": "이랜드",
+      "title": "임직원 AI Agent 개발·바이브코딩 교육",
+      "start": "2026-04",
+      "end": "2026-06",
+      "role": "주강사·실습 강사",
+      "detail": "호텔사업부·CFO실 등 사업부별 수준별 다회차, AX 기초부터 AI Agent 개발까지"
+    }
+  ],
+  "activities": [
+    {
+      "event": "2026 오픈소스 페스티벌",
+      "org": "과학기술정보통신부 주최 · 정보통신산업진흥원(NIPA) 주관",
+      "role": "모의 면접관",
+      "date": "2026-12",
+      "detail": "부대행사 「취업 실전 워크샵」에서 대학생·취업준비생·주니어 개발자 30명(6팀)의 AI 실무 과제 발표를 듣고 팀별 모의 면접·피드백"
+    },
+    {
+      "event": "SNU AI Capstone Challenge 2026",
+      "org": "서울대학교 캠퍼스타운사업단",
+      "role": "심사위원",
+      "date": "2026-11",
+      "detail": "입주기업 8곳 과제를 학생 27팀 34명이 AI로 푼 경진대회의 예선 전문가 평가·본선 심사, 사전 워크숍에서 AXHub 활용·앱 배포 실습 강의"
+    },
+    {
+      "event": "2025 오픈소스 컨트리뷰션 아카데미(OSSCA)",
+      "org": "과학기술정보통신부 주최 · 정보통신산업진흥원(NIPA) 주관",
+      "role": "멘티 수료",
+      "date": "2025-11",
+      "detail": "Hugging Face 프로젝트 팀에서 2025.07~11 오픈소스 기여 활동, 수료"
+    }
+  ],
+  "milestones": [
+    {
+      "date": "2025.03",
+      "label": "백엔드 개발자",
+      "where": "드림시스",
+      "role": "Developer"
+    },
+    {
+      "date": "2025.07",
+      "label": "오픈소스 기여 멘티",
+      "where": "OSSCA",
+      "role": "Developer"
+    },
+    {
+      "date": "2025.10",
+      "label": "PM·풀스택 개발자",
+      "where": "대모산개발단",
+      "role": "Builder"
+    },
+    {
+      "date": "2026.04",
+      "label": "첫 기업 AI 강의",
+      "where": "이랜드",
+      "role": "Instructor"
+    },
+    {
+      "date": "2026.05",
+      "label": "공동창업 · 교육사업 총괄",
+      "where": "조코딩AX파트너스",
+      "role": "Founder"
+    },
+    {
+      "date": "2026.10",
+      "label": "AX 인재전쟁 온라인 PO",
+      "where": "axacademy.ai",
+      "role": "Builder"
+    },
+    {
+      "date": "2026.11",
+      "label": "AI 경진대회 심사위원",
+      "where": "SNU AI Capstone Challenge 2026",
+      "role": "Instructor"
+    },
+    {
+      "date": "2026.12",
+      "label": "모의 면접관",
+      "where": "2026 오픈소스 페스티벌",
+      "role": "Instructor"
+    }
+  ],
+  "education": [
+    {
+      "school": "국립금오공과대학교",
+      "major": "컴퓨터소프트웨어공학과",
+      "degree": "학사",
+      "start": "2015-03",
+      "end": "2021-02"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "TOPCIT 수준 4",
+      "issuer": "정보통신기획평가원",
+      "date": "2025-05"
+    },
+    {
+      "name": "정보처리기사",
+      "issuer": "한국산업인력공단",
+      "date": "2022-11"
+    }
+  ],
+  "skills": [
+    "AI Agent",
+    "바이브코딩",
+    "SDD",
+    "Context Engineering",
+    "Claude Code",
+    "MCP",
+    "CLI",
+    "백엔드",
+    "클라우드"
+  ],
+  "links": {
+    "github": "https://github.com/AhnJoonSung",
+    "blog": "https://velog.io/@tjdtna01",
+    "email": "arlo@jocodingax.ai"
+  },
+  "photos": [
+    {
+      "src": "assets/lecture/nhis-wide.jpg",
+      "org": "농협정보시스템 AX Leader 과정",
+      "caption": "업무 한 건을 단계로 쪼개 시간을 재 보는 시간",
+      "date": "2026-11",
+      "lecture": "AX Leader 과정"
+    },
+    {
+      "src": "assets/lecture/nhis-stage.jpg",
+      "org": "농협정보시스템 AX Leader 과정",
+      "caption": "단계마다 몇 분이 드는지부터 봅니다",
+      "date": "2026-11",
+      "lecture": "AX Leader 과정"
+    },
+    {
+      "src": "assets/lecture/nhis-intro.jpg",
+      "org": "농협정보시스템 AX Leader 과정",
+      "caption": "오늘은 왜 만들기부터 하지 않나",
+      "date": "2026-11",
+      "lecture": "AX Leader 과정"
+    },
+    {
+      "src": "assets/lecture/kicox-intro.jpg",
+      "org": "한국산업단지공단",
+      "caption": "AI 에이전트 실무교육 첫 시간, 강사 소개",
+      "date": "2026-11",
+      "lecture": "AI 에이전트 실무교육"
+    },
+    {
+      "src": "assets/lecture/kicox-lecture.jpg",
+      "org": "한국산업단지공단",
+      "caption": "2회차 시작 전, 강의자료 받는 법 안내",
+      "date": "2026-11",
+      "lecture": "AI 에이전트 실무교육"
+    },
+    {
+      "src": "assets/lecture/kpf-tool.jpg",
+      "org": "한국언론진흥재단",
+      "caption": "주장을 넣으면 근거를 찾아 판정하는 도구",
+      "date": "2026-11",
+      "lecture": "대구지사 언론인 전문연수 - AI 바이브코딩 실습"
+    },
+    {
+      "src": "assets/lecture/kpf-demo.jpg",
+      "org": "한국언론진흥재단",
+      "caption": "직접 만든 팩트체크 도구로 판정 시연",
+      "date": "2026-11",
+      "lecture": "대구지사 언론인 전문연수 - AI 바이브코딩 실습"
+    },
+    {
+      "src": "assets/lecture/kpf-share.jpg",
+      "org": "한국언론진흥재단",
+      "caption": "조별로 오늘 만든 도구 공유",
+      "date": "2026-11",
+      "lecture": "대구지사 언론인 전문연수 - AI 바이브코딩 실습"
+    },
+    {
+      "src": "assets/lecture/snu-group.jpg",
+      "org": "SNU AI Capstone Challenge 2026",
+      "caption": "서울대 캠퍼스타운 AI 캡스톤 경진대회 본선",
+      "date": "2026-11",
+      "lecture": "SNU AI Capstone Challenge 2026"
+    },
+    {
+      "src": "assets/lecture/snu-talk.jpg",
+      "org": "SNU AI Capstone Challenge 2026",
+      "caption": "심사위원 소개 시간",
+      "date": "2026-11",
+      "lecture": "SNU AI Capstone Challenge 2026"
+    },
+    {
+      "src": "assets/lecture/snu-judge.jpg",
+      "org": "SNU AI Capstone Challenge 2026",
+      "caption": "심사위원으로 본선 발표 질의",
+      "date": "2026-11",
+      "lecture": "SNU AI Capstone Challenge 2026"
+    },
+    {
+      "src": "assets/lecture/snu-mic.jpg",
+      "org": "SNU AI Capstone Challenge 2026",
+      "caption": "팀별 발표 피드백",
+      "date": "2026-11",
+      "lecture": "SNU AI Capstone Challenge 2026"
+    },
+    {
+      "src": "assets/lecture/nia-slide.jpg",
+      "org": "NIA 한국지능정보사회진흥원",
+      "caption": "AI로 프로그램 만들기와 프로그램이 AI를 부르는 것의 차이",
+      "date": "2026-10",
+      "lecture": "AI 활용교육 2차"
+    },
+    {
+      "src": "assets/lecture/nia-qna.jpg",
+      "org": "NIA 한국지능정보사회진흥원",
+      "caption": "실습 중 질문에 답하는 시간",
+      "date": "2026-10",
+      "lecture": "AI 활용교육 2차"
+    },
+    {
+      "src": "assets/lecture/amer-lecture.jpg",
+      "org": "아머스포츠 코리아",
+      "caption": "바이브 코딩은 어떻게 시작하나요",
+      "date": "2026-08",
+      "lecture": "AI 응용 강의 - 실습 파트"
+    },
+    {
+      "src": "assets/lecture/eland-qna.jpg",
+      "org": "이랜드",
+      "caption": "자리로 찾아가 질문에 답하는 실습 시간",
+      "date": "2026-04",
+      "lecture": "임직원 AI Agent 개발·바이브코딩 교육"
+    },
+    {
+      "src": "assets/lecture/ossca-launch.jpg",
+      "org": "2025 오픈소스 컨트리뷰션 아카데미(OSSCA)",
+      "caption": "발대식",
+      "date": "2025-07",
+      "lecture": "2025 오픈소스 컨트리뷰션 아카데미(OSSCA)"
+    },
+    {
+      "src": "assets/lecture/ossca-team.jpg",
+      "org": "2025 오픈소스 컨트리뷰션 아카데미(OSSCA)",
+      "caption": "Hugging Face 팀 활동",
+      "date": "2025-09",
+      "lecture": "2025 오픈소스 컨트리뷰션 아카데미(OSSCA)"
+    },
+    {
+      "src": "assets/lecture/ossca-final.jpg",
+      "org": "2025 오픈소스 컨트리뷰션 아카데미(OSSCA)",
+      "caption": "성과공유회",
+      "date": "2025-11",
+      "lecture": "2025 오픈소스 컨트리뷰션 아카데미(OSSCA)"
+    }
+  ],
+  "devClients": [
+    {
+      "name": "SK hynix",
+      "what": "EAP 솔루션 유지보수·마이그레이션"
+    },
+    {
+      "name": "삼성전자 온양",
+      "what": "장비 데이터 수집·전송"
+    },
+    {
+      "name": "KAIST 나노종합기술원",
+      "what": "대용량 파일 전송 시스템"
+    }
+  ],
+  "devStack": [
+    "Spring Boot",
+    "MyBatis",
+    "MariaDB",
+    "SFTP",
+    "Xen Server"
+  ]
+}
