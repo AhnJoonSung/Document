@@ -279,3 +279,8 @@ body.no-gl{background:radial-gradient(60% 50% at 75% 40%,rgba(68,205,255,.12),tr
   html{scroll-behavior:auto}
   .reveal{opacity:1;transform:none}
 }
+.grp{margin:40px 0 0;font-size:13.5px;color:var(--ink-3)}
+.grp b{color:var(--c);font-weight:600;margin-right:6px}
+.role-main > .grp:first-child{margin-top:0}
+.names a{color:inherit;text-decoration:none}
+.names a:hover{color:var(--c)}

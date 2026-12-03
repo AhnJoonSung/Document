@@ -74,10 +74,13 @@ function renderContent(d) {
   // 역할마다: 한 줄 + 숫자나 이름 몇 개. 긴 설명은 쓰지 않는다
   const sections = [
     {
-      head: '반도체 공장의 데이터를 옮기던 백엔드 개발자',
-      meta: `${short(dev.company)} · ${ym(dev.start)} ~ ${ym(dev.end)}`,
-      body: `<ul class="names">${d.devClients.map((c) => `<li><b>${esc(c.name)}</b><span>${esc(c.what)}</span></li>`).join('')}</ul>
-        <ul class="chips">${d.devStack.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>`,
+      head: '반도체 공장 백엔드에서 풀스택 PM까지',
+      meta: `${short(dev.company)} · ${short(pm.company)} · ${ym(dev.start)} ~ ${ym(pm.end)}`,
+      body: `<p class="grp"><b>${short(dev.company)}</b> 백엔드 개발자 · ${ym(dev.start)} ~ ${ym(dev.end)}</p>
+        <ul class="names">${d.devClients.map((c) => `<li><b>${esc(c.name)}</b><span>${esc(c.what)}</span></li>`).join('')}</ul>
+        <ul class="chips">${d.devStack.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>
+        <p class="grp"><b>${short(pm.company)}</b> PM·풀스택 개발자 · ${ym(pm.start)} ~ ${ym(pm.end)}</p>
+        <ul class="names">${outsourced.map((p) => `<li><b>${esc(p.short || p.title)}</b><span>${esc(p.role)}</span></li>`).join('')}</ul>`,
     },
     {
       head: `${d.lectures.length}번의 기업 강의, 수강생이 직접 만들고 끝납니다`,
@@ -97,9 +100,9 @@ function renderContent(d) {
     },
     {
       head: '필요하면 직접 만듭니다',
-      meta: `${short(pm.company)} PM·풀스택 · ${ym(pm.start)} ~ ${ym(pm.end)}`,
-      body: `<p class="lead">기획, 개발, 배포, 운영까지 한 사람이 끝까지.</p>
-        <ul class="names">${outsourced.map((p) => `<li><b>${esc(p.short || p.title)}</b><span>${esc(p.role)}</span></li>`).join('')}</ul>`,
+      meta: `${short(fou.company)} · ${ym(platforms.map((p) => p.start).sort()[0])} ~ 현재`,
+      body: `<p class="lead">기획, 개발, 배포, 운영까지 한 사람이 끝까지. 지금 돌아가는 서비스 ${platforms.length}개.</p>
+        <ul class="names">${platforms.map((p, i) => `<li><b><a href="#prod-${i}">${esc(p.short || p.title)}</a></b><span>${esc(p.role)}</span></li>`).join('')}</ul>`,
     },
   ];
 
@@ -118,7 +121,7 @@ function renderContent(d) {
   );
   const products = `<section class="products" id="products" style="--c:${ROLES[3].color}">
       <div class="block-head reveal"><h2>지금 돌아가는 것들</h2></div>
-      ${platforms.map((p) => `<article class="prod reveal">
+      ${platforms.map((p, i) => `<article class="prod reveal" id="prod-${i}">
         <div class="frame"><div class="bar"><i></i><i></i><i></i><span>${esc(p.media.host)}</span></div>
           ${p.media.video ? `<video muted loop playsinline preload="none" poster="${esc(p.media.poster)}" data-src="${esc(p.media.video)}" aria-label="${esc(p.title)} 화면 녹화"></video>` : `<img loading="lazy" src="${esc(p.media.image)}" alt="${esc(p.title)} 화면">`}
         </div>
