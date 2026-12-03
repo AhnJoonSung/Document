@@ -113,7 +113,7 @@
       "media": {
         "video": "assets/product/assessment.mp4",
         "poster": "assets/product/assessment.jpg",
-        "host": "axacademy.ai/assessment",
+        "host": "axclass.lounge.axhub.ai/apta",
         "stat": "740+",
         "statLabel": "누적 응시"
       },
@@ -132,8 +132,8 @@
       ],
       "media": {
         "image": "assets/product/axedu.jpg",
-        "host": "edu.jocodingax.ai",
-        "note": "강사 화면 · 강의명은 흐리게 처리",
+        "host": "edu-admin.jocodingax.ai",
+        "note": "관리자 만족도 리포트 · 고객사·수강생 이름은 흐리게 처리",
         "stat": "1,600+",
         "statLabel": "누적 수강생"
       },
