@@ -299,18 +299,18 @@
       "detail": "「AI 커리어 부트캠프」에서 대학생·취업준비생·주니어 개발자 30명(6팀)의 AI 실무 과제를 멘토링하고 팀별 피드백"
     },
     {
+      "event": "농협정보시스템 AX Leader 과정 최종 평가",
+      "org": "농협정보시스템",
+      "role": "심사위원",
+      "date": "2026-12",
+      "detail": "AX Leader 과정(38명) 최종 평가일에 수강생이 자기 업무로 만든 AI 업무 에이전트 결과물 심사"
+    },
+    {
       "event": "SNU AI Capstone Challenge 2026",
       "org": "서울대학교 캠퍼스타운사업단",
       "role": "심사위원",
       "date": "2026-11",
       "detail": "입주기업 8곳 과제를 학생 27팀 34명이 AI로 푼 경진대회의 예선 전문가 평가·본선 심사, 사전 워크숍에서 AXHub 활용·앱 배포 실습 강의"
-    },
-    {
-      "event": "농협정보시스템 NEXT 20 AI 해커톤",
-      "org": "농협정보시스템",
-      "role": "심사위원",
-      "date": "2026-07",
-      "detail": "임직원 교육에서 나온 사내 AI 해커톤 본행사(10팀 발표) 심사, 종이 평가지 대신 쓰는 온라인 심사 시스템 운영"
     },
     {
       "event": "2025 오픈소스 컨트리뷰션 아카데미(OSSCA)",
@@ -556,6 +556,13 @@
       "lecture": "AX 1기 임직원 AI 활용·바이브코딩 과정"
     },
     {
+      "src": "assets/lecture/spigen-coaching.jpg",
+      "org": "슈피겐코리아",
+      "caption": "1:1 퍼실, 각자의 업무 과제를 함께 다듬기",
+      "date": "2026-08",
+      "lecture": "임원 대상 AI 바이브코딩 업무혁신 과정"
+    },
+    {
       "src": "assets/lecture/spigen-a.jpg",
       "org": "슈피겐코리아",
       "caption": "임원 대상 실습, 질문을 받으며 진행",
@@ -568,20 +575,6 @@
       "caption": "각자 만든 결과물을 화면에 띄워 점검",
       "date": "2026-06",
       "lecture": "임원 대상 AI 바이브코딩 업무혁신 과정"
-    },
-    {
-      "src": "assets/lecture/spigen-c.jpg",
-      "org": "슈피겐코리아",
-      "caption": "데이터가 한곳에 있어야 AI가 제대로 일합니다",
-      "date": "2026-06",
-      "lecture": "임원 대상 AI 바이브코딩 업무혁신 과정"
-    },
-    {
-      "src": "assets/lecture/nhis-hackathon.jpg",
-      "org": "농협정보시스템",
-      "caption": "NEXT 20 AI 해커톤 본행사, 팀별 발표와 심사",
-      "date": "2026-07",
-      "lecture": "농협정보시스템 NEXT 20 AI 해커톤"
     }
   ],
   "devClients": [
