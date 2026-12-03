@@ -561,20 +561,6 @@
       "caption": "1:1 퍼실, 각자의 업무 과제를 함께 다듬기",
       "date": "2026-08",
       "lecture": "임원 대상 AI 바이브코딩 업무혁신 과정"
-    },
-    {
-      "src": "assets/lecture/spigen-a.jpg",
-      "org": "슈피겐코리아",
-      "caption": "임원 대상 실습, 질문을 받으며 진행",
-      "date": "2026-06",
-      "lecture": "임원 대상 AI 바이브코딩 업무혁신 과정"
-    },
-    {
-      "src": "assets/lecture/spigen-b.jpg",
-      "org": "슈피겐코리아",
-      "caption": "각자 만든 결과물을 화면에 띄워 점검",
-      "date": "2026-06",
-      "lecture": "임원 대상 AI 바이브코딩 업무혁신 과정"
     }
   ],
   "devClients": [
