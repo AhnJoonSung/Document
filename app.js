@@ -1,11 +1,10 @@
-/* 네 역할 = 프리즘을 지나 갈라지는 네 빛 */
+/* 세 역할 = 프리즘을 지나 갈라지는 세 빛 */
 const ROLES = [
   { key: 'developer', name: 'Developer', color: '#2D64FA' },
   { key: 'instructor', name: 'Instructor', color: '#44CDFF' },
   { key: 'founder', name: 'Founder', color: '#FFB547' },
-  { key: 'builder', name: 'Builder', color: '#FF6B5A' },
 ];
-const IDX = { Developer: 0, Instructor: 1, Founder: 2, Builder: 3 };
+const IDX = { Developer: 0, Instructor: 1, Founder: 2 };
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const state = { focus: -1, hover: -1, dim: false };
 
@@ -74,13 +73,15 @@ function renderContent(d) {
   // 역할마다: 한 줄 + 숫자나 이름 몇 개. 긴 설명은 쓰지 않는다
   const sections = [
     {
-      head: '반도체 공장 백엔드에서 풀스택 PM까지',
-      meta: `${short(dev.company)} · ${short(pm.company)} · ${ym(dev.start)} ~ ${ym(pm.end)}`,
+      head: '반도체 공장 백엔드에서 직접 만든 서비스까지',
+      meta: `${ym(dev.start)} ~ 현재`,
       body: `<p class="grp"><b>${short(dev.company)}</b> 백엔드 개발자 · ${ym(dev.start)} ~ ${ym(dev.end)}</p>
         <ul class="names">${d.devClients.map((c) => `<li><b>${esc(c.name)}</b><span>${esc(c.what)}</span></li>`).join('')}</ul>
         <ul class="chips">${d.devStack.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>
         <p class="grp"><b>${short(pm.company)}</b> PM·풀스택 개발자 · ${ym(pm.start)} ~ ${ym(pm.end)}</p>
-        <ul class="names">${outsourced.map((p) => `<li><b>${esc(p.short || p.title)}</b><span>${esc(p.role)}</span></li>`).join('')}</ul>`,
+        <ul class="names">${outsourced.map((p) => `<li><b>${esc(p.short || p.title)}</b><span>${esc(p.role)}</span></li>`).join('')}</ul>
+        <p class="grp"><b>${short(fou.company)}</b> 직접 기획·개발한 서비스 · ${ym(platforms.map((p) => p.start).sort()[0])} ~ 현재</p>
+        <ul class="names">${platforms.map((p, i) => `<li><b><a href="#prod-${i}">${esc(p.short || p.title)}</a></b><span>${esc(p.role)}</span></li>`).join('')}</ul>`,
     },
     {
       head: `${d.lectures.length}번의 기업 강의, 수강생이 직접 만들고 끝납니다`,
@@ -98,12 +99,6 @@ function renderContent(d) {
       body: `<ol class="steps">${fou.flow.map((f) => `<li>${esc(f)}</li>`).join('<li class="arr" aria-hidden="true"></li>')}</ol>
         <div class="facts"><div><b>${esc(fou.facts[0].value)}</b><span>교육을 맡긴 고객사</span></div></div>`,
     },
-    {
-      head: '필요하면 직접 만듭니다',
-      meta: `${short(fou.company)} · ${ym(platforms.map((p) => p.start).sort()[0])} ~ 현재`,
-      body: `<p class="lead">기획, 개발, 배포, 운영까지 한 사람이 끝까지. 지금 돌아가는 서비스 ${platforms.length}개.</p>
-        <ul class="names">${platforms.map((p, i) => `<li><b><a href="#prod-${i}">${esc(p.short || p.title)}</a></b><span>${esc(p.role)}</span></li>`).join('')}</ul>`,
-    },
   ];
 
   const viewer = (list, label) => `<aside class="role-side reveal" aria-label="${label}">
@@ -119,8 +114,8 @@ function renderContent(d) {
         <div class="role-main">${sections[i].body}</div>
       </div>${i === 1 ? viewer(lecPh, '강의 현장 사진') : ''}</section>`
   );
-  const products = `<section class="products" id="products" style="--c:${ROLES[3].color}">
-      <div class="block-head reveal"><h2>지금 돌아가는 것들</h2></div>
+  const products = `<section class="products" id="products" style="--c:${ROLES[0].color}">
+      <div class="block-head reveal"><h2>지금 돌아가는 것들</h2><p>필요하면 직접 만듭니다. 기획, 개발, 배포, 운영까지 한 사람이 끝까지.</p></div>
       ${platforms.map((p, i) => `<article class="prod reveal" id="prod-${i}">
         <div class="frame"><div class="bar"><i></i><i></i><i></i><span>${esc(p.media.host)}</span></div>
           ${p.media.video ? `<video muted loop playsinline preload="none" poster="${esc(p.media.poster)}" data-src="${esc(p.media.video)}" aria-label="${esc(p.title)} 화면 녹화"></video>` : `<img loading="lazy" src="${esc(p.media.image)}" alt="${esc(p.title)} 화면">`}
@@ -162,7 +157,7 @@ function initObservers() {
   document.querySelectorAll('.reveal').forEach((el, i) => { el.style.transitionDelay = el.closest('.path-line,.numbers-grid') ? `${(i % 9) * 0.06}s` : '0s'; rv.observe(el); });
 
   // 화면 가운데에 걸린 구역이 지금 켤 빛을 정한다
-  const zones = [['.hero', -1], ['.numbers', -1], ...ROLES.map((r, i) => [`#role-${r.key}`, i]), ['#products', 3], ['#activities', -2], ['.path', -2], ['.contact', -2]];
+  const zones = [['.hero', -1], ['.numbers', -1], ...ROLES.map((r, i) => [`#role-${r.key}`, i]), ['#products', 0], ['#activities', -2], ['.path', -2], ['.contact', -2]];
   const io = new IntersectionObserver((es) => {
     es.forEach((e) => {
       if (!e.isIntersecting) return;
@@ -185,8 +180,8 @@ function initObservers() {
 /* ---------- 첫 화면: 실사 프리즘 이미지 + 코드로 얹는 빛 ---------- */
 // 이미지(1920x1080) 안의 빛 좌표(비율). 시안/hero/A/hero.png 에서 측정
 const ART = { w: 1920, h: 1080, entry: [0.604, 0.424], exit: [0.752, 0.478],
-  // ROLES 순서: Developer 파랑, Instructor 하늘, Founder 호박, Builder 산호
-  ends: [[1.0, 0.79], [1.0, 0.701], [1.0, 0.621], [1.0, 0.561]] };
+  // ROLES 순서: Developer 파랑, Instructor 하늘, Founder 호박
+  ends: [[1.0, 0.79], [1.0, 0.701], [1.0, 0.621]] };
 
 function initHero() {
   const stage = $('.stage'), img = $('#art'), canvas = $('#fx');
@@ -274,7 +269,7 @@ function initHero() {
 
       // 빛 알갱이가 계속 흐른다(빛이 살아 있게)
       if (!reduce && t > 2.2 && t > nextSpawn) {
-        photons.push({ k: 0, i: state.hover >= 0 ? state.hover : Math.floor(Math.random() * 4) });
+        photons.push({ k: 0, i: state.hover >= 0 ? state.hover : Math.floor(Math.random() * ROLES.length) });
         nextSpawn = t + 0.45 + Math.random() * 0.5;
       }
       for (let j = photons.length - 1; j >= 0; j--) {
