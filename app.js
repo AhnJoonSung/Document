@@ -1,7 +1,7 @@
 /* 세 역할 = 프리즘을 지나 갈라지는 세 빛 */
 const ROLES = [
   { key: 'developer', name: 'Developer', color: '#2D64FA' },
-  { key: 'instructor', name: 'Instructor', color: '#44CDFF' },
+  { key: 'instructor', name: 'Instructor', color: '#FF6B5A' },
   { key: 'founder', name: 'Founder', color: '#FFB547' },
 ];
 const IDX = { Developer: 0, Instructor: 1, Founder: 2 };
@@ -80,7 +80,7 @@ function renderContent(d) {
         <ul class="chips">${d.devStack.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>
         <p class="grp"><b>${short(pm.company)}</b> PM·풀스택 개발자 · ${ym(pm.start)} ~ ${ym(pm.end)}</p>
         <ul class="names">${outsourced.map((p) => `<li><b>${esc(p.short || p.title)}</b><span>${esc(p.role)}</span></li>`).join('')}</ul>
-        <p class="grp"><b>${short(fou.company)}</b> 직접 기획·개발한 서비스 · ${ym(platforms.map((p) => p.start).sort()[0])} ~ 현재</p>
+        <p class="grp"><b>${short(fou.company)}</b> 직접 기획·개발한 서비스 · ${ym(fou.start)} ~ 현재</p>
         <ul class="names">${platforms.map((p, i) => `<li><b><a href="#prod-${i}">${esc(p.short || p.title)}</a></b><span>${esc(p.role)}</span></li>`).join('')}</ul>`,
     },
     {
@@ -178,10 +178,10 @@ function initObservers() {
 }
 
 /* ---------- 첫 화면: 실사 프리즘 이미지 + 코드로 얹는 빛 ---------- */
-// 이미지(1920x1080) 안의 빛 좌표(비율). 시안/hero/A/hero.png 에서 측정
+// 이미지(1920x1080) 안의 빛 좌표(비율). assets/hero/prism.jpg 에서 측정
 const ART = { w: 1920, h: 1080, entry: [0.604, 0.424], exit: [0.752, 0.478],
-  // ROLES 순서: Developer 파랑, Instructor 하늘, Founder 호박
-  ends: [[1.0, 0.79], [1.0, 0.701], [1.0, 0.621]] };
+  // ROLES 순서: Developer 파랑, Instructor 빨강, Founder 호박 (그림 속 세 빛줄기)
+  ends: [[1.0, 0.79], [1.0, 0.561], [1.0, 0.621]] };
 
 function initHero() {
   const stage = $('.stage'), img = $('#art'), canvas = $('#fx');

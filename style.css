@@ -1,6 +1,6 @@
 :root{
   --bg:#07080c; --ink:#f2f1ec; --ink-2:rgba(242,241,236,.72); --ink-3:rgba(242,241,236,.5); --line:rgba(242,241,236,.12);
-  --dev:#2D64FA; --ins:#44CDFF; --fou:#FFB547; --bui:#FF6B5A;
+  --dev:#2D64FA; --ins:#FF6B5A; --fou:#FFB547; --bui:#FF6B5A;
   --ease:cubic-bezier(.22,1,.36,1);
   --sans:"Geist","Pretendard Variable",Pretendard,system-ui,sans-serif;
   --kr:"Pretendard Variable",Pretendard,system-ui,sans-serif;
@@ -66,7 +66,7 @@ main,.path,.contact,.nav{position:relative;z-index:3}
 
 /* numbers */
 .numbers{max-width:1440px;margin:0 auto;padding:40px clamp(20px,4vw,56px) 120px}
-.numbers-rule{height:1px;background:linear-gradient(90deg,var(--dev),var(--ins) 35%,var(--fou) 65%,var(--bui));opacity:.7}
+.numbers-rule{height:1px;background:linear-gradient(90deg,var(--dev),var(--fou) 50%,var(--ins));opacity:.7}
 .numbers-grid{display:grid;grid-template-columns:repeat(4,1fr)}
 .num{padding:28px 24px 0 0;border-right:1px solid var(--line);margin-right:24px}
 .num:last-child{border-right:0}
@@ -222,7 +222,7 @@ main,.path,.contact,.nav{position:relative;z-index:3}
 .path-title{font-family:var(--sans);font-weight:500;font-size:clamp(34px,4.2vw,60px);letter-spacing:-.04em;margin:0;line-height:1.05}
 .path-sub{color:var(--ink-2);margin:18px 0 0;max-width:36em}
 .path-line{list-style:none;margin:72px 0 0;padding:0;display:grid;grid-template-columns:repeat(8,1fr);position:relative}
-.path-line::before{content:"";position:absolute;left:0;right:0;top:7px;height:1px;background:linear-gradient(90deg,rgba(255,255,255,.9),var(--dev) 15%,var(--bui) 35%,var(--ins) 55%,var(--fou) 70%,var(--ins) 92%,transparent)}
+.path-line::before{content:"";position:absolute;left:0;right:0;top:7px;height:1px;background:linear-gradient(90deg,rgba(255,255,255,.9),var(--dev) 20%,var(--ins) 50%,var(--fou) 75%,var(--ins) 92%,transparent)}
 .path-line li{position:relative;padding:32px 14px 0 0}
 .path-line li::before{content:"";position:absolute;top:2px;left:0;width:11px;height:11px;border-radius:50%;background:var(--c);box-shadow:0 0 16px var(--c)}
 .path-line .d{font-family:var(--mono);font-size:12.5px;color:var(--ink-3)}
@@ -257,7 +257,7 @@ body.no-gl{background:radial-gradient(60% 50% at 75% 40%,rgba(68,205,255,.12),tr
   body.reading .veil{opacity:0}
   .work{grid-template-columns:1fr}
   .path-line{grid-template-columns:1fr;gap:0}
-  .path-line::before{left:5px;right:auto;top:0;bottom:0;width:1px;height:auto;background:linear-gradient(180deg,#fff,var(--dev) 15%,var(--bui) 35%,var(--ins) 55%,var(--fou) 70%,var(--ins) 92%,transparent)}
+  .path-line::before{left:5px;right:auto;top:0;bottom:0;width:1px;height:auto;background:linear-gradient(180deg,#fff,var(--dev) 20%,var(--ins) 50%,var(--fou) 75%,var(--ins) 92%,transparent)}
   .path-line li{padding:0 0 28px 32px}
   .contact-meta{grid-template-columns:1fr}
   .lec-list{grid-template-columns:1fr}

@@ -33,7 +33,7 @@
     {
       "company": "주식회사 조코딩AX파트너스",
       "role": "공동창업자 · 교육사업 총괄",
-      "start": "2026-05",
+      "start": "2026-04",
       "end": null,
       "chapter": "Founder",
       "flow": [
@@ -215,12 +215,12 @@
     },
     {
       "org": "농협정보시스템",
-      "title": "AX Leader 과정",
-      "start": "2026-11",
+      "title": "임직원 AI 활용·바이브코딩 교육, AX Leader 과정",
+      "start": "2026-06",
       "end": "2026-11",
       "role": "주강사",
       "satisfaction": 4.79,
-      "detail": "문제 선별 → AI 적용 판단 → 구조 설계 → 프로토타입. Claude Code로 업무 에이전트 제작, 사내 AX Hub 배포까지"
+      "detail": "임직원 35명 4회차 교육을 사내 AI 해커톤과 심사 시스템 운영으로 잇고, AX Leader 과정(38명)에서 문제 선별 → 구조 설계 → Claude Code 업무 에이전트 제작 → 사내 AX Hub 배포까지"
     },
     {
       "org": "한국산업단지공단",
@@ -282,14 +282,6 @@
       "detail": "임원 10명, 8회차. 임원별 관리 업무 자동화, 1:1 퍼실리테이팅·전사 특강으로 연계"
     },
     {
-      "org": "농협정보시스템",
-      "title": "임직원 AI 활용·바이브코딩 교육",
-      "start": "2026-06",
-      "end": "2026-07",
-      "role": "운영 총괄",
-      "detail": "임직원 35명, 4회차. 결과물을 사내 AI 해커톤으로 연결, 심사 시스템 구축·운영"
-    },
-    {
       "org": "이랜드",
       "title": "임직원 AI Agent 개발·바이브코딩 교육",
       "start": "2026-04",
@@ -347,7 +339,7 @@
       "role": "Instructor"
     },
     {
-      "date": "2026.05",
+      "date": "2026.04",
       "label": "공동창업 · 교육사업 총괄",
       "where": "조코딩AX파트너스",
       "role": "Founder"
@@ -411,24 +403,24 @@
   "photos": [
     {
       "src": "assets/lecture/nhis-wide.jpg",
-      "org": "농협정보시스템 AX Leader 과정",
+      "org": "농협정보시스템",
       "caption": "업무 한 건을 단계로 쪼개 시간을 재 보는 시간",
       "date": "2026-11",
-      "lecture": "AX Leader 과정"
+      "lecture": "임직원 AI 활용·바이브코딩 교육, AX Leader 과정"
     },
     {
       "src": "assets/lecture/nhis-stage.jpg",
-      "org": "농협정보시스템 AX Leader 과정",
+      "org": "농협정보시스템",
       "caption": "단계마다 몇 분이 드는지부터 봅니다",
       "date": "2026-11",
-      "lecture": "AX Leader 과정"
+      "lecture": "임직원 AI 활용·바이브코딩 교육, AX Leader 과정"
     },
     {
       "src": "assets/lecture/nhis-intro.jpg",
-      "org": "농협정보시스템 AX Leader 과정",
+      "org": "농협정보시스템",
       "caption": "오늘은 왜 만들기부터 하지 않나",
       "date": "2026-11",
-      "lecture": "AX Leader 과정"
+      "lecture": "임직원 AI 활용·바이브코딩 교육, AX Leader 과정"
     },
     {
       "src": "assets/lecture/kicox-intro.jpg",
