@@ -6,6 +6,7 @@ const ROLES = [
 ];
 const IDX = { Developer: 0, Instructor: 1, Founder: 2 };
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const phone = matchMedia('(max-width:600px)').matches; // 휴대폰은 글자가 읽히게 확대한 화면(media.phone)을 쓴다
 const state = { focus: -1, hover: -1, dim: false };
 
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -38,6 +39,8 @@ function initViewer(root, photos) {
   thumbs.forEach((t, k) => { t.addEventListener('click', () => { hold = true; show(k); }); });
   rows.forEach((li) => {
     const go = () => { hold = true; show(Number(li.dataset.ph)); };
+    // 터치 화면은 사진이 목록 아래에 있어, 누르면 사진으로 내려간다
+    li.addEventListener('click', () => { if (matchMedia('(hover:none)').matches) { go(); img.scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' }); } });
     li.addEventListener('pointerenter', go); li.addEventListener('focus', go);
     li.addEventListener('pointerleave', () => (hold = false)); li.addEventListener('blur', () => (hold = false));
   });
@@ -62,7 +65,7 @@ function renderContent(d) {
   const pm = d.career.find((c) => c.chapter === 'PM');
   const fou = d.career.find((c) => c.chapter === 'Founder');
   const built = d.projects.filter((p) => p.role !== '백엔드');
-  const platforms = built.filter((p) => p.media);
+  const platforms = built.filter((p) => p.media).map((p) => (phone && p.media.phone ? { ...p, tall: true, media: { ...p.media, ...p.media.phone } } : p));
   const outsourced = built.filter((p) => !p.media);
   const rated = d.lectures.filter((l) => l.satisfaction);
   const avg = rated.reduce((s, l) => s + l.satisfaction, 0) / rated.length;
@@ -117,7 +120,7 @@ function renderContent(d) {
   const products = `<section class="products" id="products" style="--c:${ROLES[0].color}">
       <div class="block-head reveal"><h2>지금 돌아가는 것들</h2><p>필요하면 직접 만듭니다. 기획, 개발, 배포, 운영까지 한 사람이 끝까지.</p></div>
       ${platforms.map((p, i) => `<article class="prod reveal" id="prod-${i}">
-        <div class="frame"><div class="bar"><i></i><i></i><i></i><span>${esc(p.media.host)}</span></div>
+        <div class="frame${p.tall ? ' tall' : ''}"><div class="bar"><i></i><i></i><i></i><span>${esc(p.media.host)}</span></div>
           ${p.media.video ? `<video muted loop playsinline preload="none" poster="${esc(p.media.poster)}" data-src="${esc(p.media.video)}" aria-label="${esc(p.title)} 화면 녹화"></video>` : `<img loading="lazy" src="${esc(p.media.image)}" alt="${esc(p.title)} 화면">`}
         </div>
         <div class="prod-text">
@@ -148,7 +151,7 @@ function renderContent(d) {
   mail.href = `mailto:${d.links.email}`;
   $('#links').innerHTML = `<a class="btn btn-ghost" href="${esc(d.links.github)}" target="_blank" rel="noopener">GitHub</a>
     <a class="btn btn-ghost" href="${esc(d.links.blog)}" target="_blank" rel="noopener">블로그</a>`;
-  $('#meta').innerHTML = `<p>${d.education.map((e) => `${esc(e.school)} ${esc(e.major)}`).join('')} · ${d.certifications.map((c) => esc(c.name)).join(' · ')}</p>`;
+  $('#meta').innerHTML = `<p>${d.education.map((e) => `${esc(e.school)} ${esc(e.major)}`).join('')} <span>${d.certifications.map((c) => esc(c.name)).join(' · ')}</span></p>`;
   $('#updated').textContent = d.updated;
 }
 
