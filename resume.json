@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-09",
   "name": "안준성",
   "name_en": "Ahn Joonsung",
   "identity": {
@@ -212,6 +212,15 @@
   ],
   "lectures": [
     {
+      "org": "중소벤처기업부",
+      "title": "AI 역량강화 워크숍 - 실습 파트",
+      "start": "2026-12",
+      "end": "2026-12",
+      "role": "주강사",
+      "satisfaction": 5,
+      "detail": "중기부 공무원 대상 3시간 실습형. 매일 아침 언론 동향 보고를 소재로 기사 수집 → 한글 보고서 → Gmail 보고 메일 초안, 각자 업무 자동화 프로그램 제작"
+    },
+    {
       "org": "채널A",
       "title": "취재기자 업무 자동화 교육",
       "start": "2026-09",
@@ -415,6 +424,27 @@
     "email": "arlo@jocodingax.ai"
   },
   "photos": [
+    {
+      "src": "assets/lecture/kosi-quiz.jpg",
+      "org": "중소벤처기업부",
+      "caption": "매번 똑같은 순서로 하는 일은 어디에 맡길까, 라이브 퀴즈",
+      "date": "2026-12",
+      "lecture": "AI 역량강화 워크숍 - 실습 파트"
+    },
+    {
+      "src": "assets/lecture/kosi-story.jpg",
+      "org": "중소벤처기업부",
+      "caption": "언론 동향 보고 장면으로 실습 흐름 설명",
+      "date": "2026-12",
+      "lecture": "AI 역량강화 워크숍 - 실습 파트"
+    },
+    {
+      "src": "assets/lecture/kosi-account.jpg",
+      "org": "중소벤처기업부",
+      "caption": "나만 쓰는 프로그램은 내 구독 계정으로",
+      "date": "2026-12",
+      "lecture": "AI 역량강화 워크숍 - 실습 파트"
+    },
     {
       "src": "assets/lecture/nhis-wide.jpg",
       "org": "농협정보시스템",
