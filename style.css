@@ -32,6 +32,8 @@ main,.path,.contact,.nav{position:relative;z-index:3}
 /* hero */
 .hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:96px clamp(20px,4vw,56px) 64px;max-width:1440px;margin:0 auto}
 .hero-name{font-family:var(--sans);font-size:15px;color:var(--ink-2);margin:0 0 20px;letter-spacing:.01em}
+.hero-name{display:flex;align-items:center}
+.hero-avatar{width:56px;height:56px;border-radius:50%;object-fit:cover;margin-right:14px;border:1px solid var(--line)}
 .hero-name span{color:var(--ink);font-family:var(--kr);font-weight:600;margin-right:8px}
 .hero-title,.hero-sub{text-shadow:0 0 28px rgba(7,8,12,.85)}
 .hero-title{font-family:var(--sans);font-weight:500;font-size:clamp(44px,6.4vw,96px);line-height:.98;letter-spacing:-.045em;margin:0;max-width:11.5ch}
