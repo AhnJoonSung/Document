@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "name": "안준성",
   "name_en": "Ahn Joonsung",
   "identity": {
@@ -334,6 +334,13 @@
       "role": "멘티 수료",
       "date": "2025-11",
       "detail": "Hugging Face 프로젝트 팀에서 2025.07~11 오픈소스 기여 활동, 수료"
+    },
+    {
+      "event": "AX 인재전쟁 해커톤",
+      "org": "조코딩AX파트너스 · OpenAI",
+      "role": "운영",
+      "date": "2026-07",
+      "detail": "지원자 5,300여 명이 몰린 오프라인 AI 해커톤 운영. 현업 기업이 낸 실무 문제를 3시간 동안 AI로 푸는 본선과 챔피언 6인 파이널 피칭을 진행했고, 참가자 10명이 실제 채용으로 이어짐"
     }
   ],
   "milestones": [
@@ -591,6 +598,34 @@
       "caption": "실습 결과를 같이 보며 다음 단계로",
       "date": "2026-06",
       "lecture": "AX 1기 임직원 AI 활용·바이브코딩 과정"
+    },
+    {
+      "src": "assets/lecture/axwar-group.jpg",
+      "org": "AX 인재전쟁 해커톤",
+      "caption": "본선 참가자 단체 사진",
+      "date": "2026-07",
+      "lecture": "AX 인재전쟁 해커톤"
+    },
+    {
+      "src": "assets/lecture/axwar-hall.jpg",
+      "org": "AX 인재전쟁 해커톤",
+      "caption": "3시간 실전 풀이 현장",
+      "date": "2026-07",
+      "lecture": "AX 인재전쟁 해커톤"
+    },
+    {
+      "src": "assets/lecture/axwar-staff.jpg",
+      "org": "AX 인재전쟁 해커톤",
+      "caption": "운영진이 참가자 사이에서 현장 지원",
+      "date": "2026-07",
+      "lecture": "AX 인재전쟁 해커톤"
+    },
+    {
+      "src": "assets/lecture/axwar-countdown.jpg",
+      "org": "AX 인재전쟁 해커톤",
+      "caption": "시작 카운트다운과 진행 안내",
+      "date": "2026-07",
+      "lecture": "AX 인재전쟁 해커톤"
     }
   ],
   "devClients": [
